@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/README.md
+!/source/
+!/source/app.cs
+!/source/app.manifest
+!/source/app.ico
+!/source/build.cmd
